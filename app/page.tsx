@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 const Home = () => {
-  const [bill, setBill] = useState<number>();
+  const [bill, setBill] = useState<number>(0);
   const [selectedTip, setSelectedTip] = useState<number | null>(null);
   const [tipAmount, setTipAmount] = useState<number>(0);
   const [tt,setTotal] =  useState<number>(0);
